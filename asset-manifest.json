@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/FaridLoayza/Laboratorio_06_DA.git/static/css/main.e6c13ad2.css",
+    "main.js": "/FaridLoayza/Laboratorio_06_DA.git/static/js/main.c5942ce0.js",
+    "static/js/453.540405cf.chunk.js": "/FaridLoayza/Laboratorio_06_DA.git/static/js/453.540405cf.chunk.js",
+    "index.html": "/FaridLoayza/Laboratorio_06_DA.git/index.html",
+    "main.e6c13ad2.css.map": "/FaridLoayza/Laboratorio_06_DA.git/static/css/main.e6c13ad2.css.map",
+    "main.c5942ce0.js.map": "/FaridLoayza/Laboratorio_06_DA.git/static/js/main.c5942ce0.js.map",
+    "453.540405cf.chunk.js.map": "/FaridLoayza/Laboratorio_06_DA.git/static/js/453.540405cf.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.c5942ce0.js"
+  ]
+}
